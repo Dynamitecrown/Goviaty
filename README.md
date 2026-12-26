@@ -13,19 +13,20 @@ Govee lights that follow your screen, using as little of your PC as possible.
 
 - Windows 10 or 11
 - A Govee light with **LAN Control** turned on in the Govee Home app (open the light, then its settings)
-- [Rust](https://rustup.rs) with the Visual Studio C++ build tools, to build it
 
 It was made for and tested with the Flow Plus light bars (H6056), which set themselves up. For other models, Goviaty asks how many sections they have. These are untested.
 
 ## Install
 
-```
-cargo build --release
-```
+Download [goviaty.exe](https://github.com/Dynamitecrown/Goviaty/releases/latest/download/goviaty.exe), put it in a folder of its own and start it. Windows may warn that it does not know the program, because it is not signed: choose "More info", then "Run anyway".
 
-Copy `target\release\goviaty.exe` to a folder of its own and start it. It keeps its settings next to it, in `goviaty.json`. Allow it through the Windows firewall if asked, so that it can find your lights.
+It keeps its settings next to it, in `goviaty.json`. Allow it through the Windows firewall if asked, so that it can find your lights.
 
 Goviaty lives in the tray. Click the icon to open the window, or right-click it to pause or quit.
+
+### Build it yourself
+
+With [Rust](https://rustup.rs) and the Visual Studio C++ build tools, run `cargo build --release`. The program is then in `target\release`.
 
 ## Home Assistant
 
